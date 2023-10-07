@@ -11,6 +11,6 @@ Team details:
 |SN NO|Name|Branch|Place|
 |:----:|:--------:|:------:|:-------:|
 |1|Anuja|Chemical|Belgaum|
-|2|Siddhamt|Civil|Belgaum|
+|2|Sidhant|Civil|Belgaum|
 |3|Kesar|Mechanical|Belgaum|
 |4|Shivanand|Civil|Belgaum|
